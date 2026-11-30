@@ -71,7 +71,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://shauryabhatia21.github.io/lifeos-ai/">🌐 LifeOS AI — Personal Productivity App</a></h4>
-      <p>Unified 6-module personal management web app featuring Dashboard, Tasks, Goals, Habits, Finance Tracker, and data-driven AI Insights.</p>
+      <p>9-module productivity web app with Pomodoro, Voice Tasks, Milestones, 7-Day Habits, INR Finance, Gemini Smart Scanner, AI Assistant, and Analytics.</p>
       <sub><code>HTML5</code> • <code>CSS3</code> • <code>JavaScript</code> • <a href="https://shauryabhatia21.github.io/lifeos-ai/"><b>Open Live Site ↗</b></a> • <a href="https://github.com/shauryabhatia21/lifeos-ai"><b>View Repository ↗</b></a></sub>
     </td>
     <td width="50%" valign="top">
