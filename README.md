@@ -65,6 +65,37 @@
 
 ---
 
+### Live Websites
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://shauryabhatia21.github.io/lifeos-ai/">🌐 LifeOS AI — Personal Productivity App</a></h4>
+      <p>Unified 6-module personal management web app featuring Dashboard, Tasks, Goals, Habits, Finance Tracker, and data-driven AI Insights.</p>
+      <sub><code>HTML5</code> • <code>CSS3</code> • <code>JavaScript</code> • <a href="https://shauryabhatia21.github.io/lifeos-ai/"><b>Open Live Site ↗</b></a> • <a href="https://github.com/shauryabhatia21/lifeos-ai"><b>View Repository ↗</b></a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://shauryabhatia21.github.io/velora/">🏎️ VELORA — 3D Open Road Driving Game</a></h4>
+      <p>Playable 3D coastal open-world driving game engineered with Three.js, procedural districts, bridge, metro, airport, and gamepad support.</p>
+      <sub><code>Three.js</code> • <code>JavaScript</code> • <code>WebGL</code> • <a href="https://shauryabhatia21.github.io/velora/"><b>Play Live ↗</b></a> • <a href="https://github.com/shauryabhatia21/velora"><b>View Repository ↗</b></a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://loan-approval-prediction-system-pi.vercel.app/">🏦 Loan Approval Prediction System</a></h4>
+      <p>FinTech loan eligibility assessment, risk scoring, EMI calculator, and intelligent underwriting platform with multi-bank comparison.</p>
+      <sub><code>React 19</code> • <code>TypeScript</code> • <code>TailwindCSS</code> • <a href="https://loan-approval-prediction-system-pi.vercel.app/"><b>Open Live Site ↗</b></a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://brajposhakwebsite-phi.vercel.app/">🌸 Braj Poshak — E-Commerce Store</a></h4>
+      <p>Full-stack online storefront for handcrafted devotional dresses and accessories with responsive UI and Vercel serverless APIs.</p>
+      <sub><code>HTML5</code> • <code>Node.js</code> • <code>Vercel</code> • <a href="https://brajposhakwebsite-phi.vercel.app/"><b>Open Live Site ↗</b></a></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### Certifications & Accreditations
 
 <table>
